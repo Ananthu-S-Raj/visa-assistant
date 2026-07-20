@@ -1,0 +1,44 @@
+.env
+.env.local
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.vite/
+*.egg-info/
+chroma/
+vectorstore/chroma.sqlite3
+vectorstore/*/
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build
+dist/
+build/
+
+# Chroma (optional)
+vectorstore/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/

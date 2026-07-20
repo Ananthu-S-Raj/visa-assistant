@@ -1,0 +1,50 @@
+{
+  "country": "Schengen Area",
+  "visa_type": "Short-Stay Visa (Type C)",
+  "document_type": "Application Guidelines",
+  "version": "2024",
+  "sections": [
+    {
+      "title": "Application Process Overview",
+      "content": [
+        "Determine your main destination country in the Schengen Area",
+        "Complete the Schengen visa application form (available in multiple languages)",
+        "Gather all required documents (originals and copies)",
+        "Schedule an appointment at the appropriate embassy or visa centre",
+        "Attend your appointment and submit your application",
+        "Pay the visa fee (€80 for adults)",
+        "Wait for processing (typically 15 calendar days)",
+        "Collect your passport or have it delivered"
+      ]
+    },
+    {
+      "title": "Document Checklist",
+      "content": [
+        "Completed and signed visa application form",
+        "Valid passport (3+ months validity, 2 blank pages)",
+        "Two recent passport photographs (35x45mm)",
+        "Travel insurance (€30,000 minimum coverage)",
+        "Round-trip flight reservation",
+        "Hotel reservation or accommodation proof",
+        "Bank statements (last 3 months)",
+        "Proof of employment or business registration",
+        "Tax returns (last 2 years)",
+        "Detailed travel itinerary",
+        "Invitation letter (if visiting host)",
+        "Proof of ties to home country"
+      ]
+    },
+    {
+      "title": "Important Guidelines",
+      "content": [
+        "Apply at least 15 days before your intended travel date",
+        "Do not book non-refundable flights before visa approval",
+        "Ensure your passport has at least 2 blank pages",
+        "Keep copies of all submitted documents",
+        "Be honest and consistent in your application",
+        "Do not overstay the 90-day limit",
+        "Travel insurance must cover the entire Schengen area"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+services:
+  # ── Frontend (Nginx + React SPA) ────────────────────────────────
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "80:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+  # ── Backend (FastAPI + Uvicorn) ─────────────────────────────────
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+    environment:
+      - CORS_ORIGINS=http://localhost,http://localhost:5173
+      - CHROMA_PERSIST_DIR=/app/vectorstore
+    volumes:
+      - vectorstore:/app/vectorstore
+      - ./data:/app/data:ro
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    restart: unless-stopped
+
+  # ── Data Ingestion (run once) ───────────────────────────────────
+  # docker compose run --rm ingest
+  ingest:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+    environment:
+      - CHROMA_PERSIST_DIR=/app/vectorstore
+    volumes:
+      - vectorstore:/app/vectorstore
+      - ./data:/app/data:ro
+    command: ["python", "ingest.py", "--data-dir", "/app/data"]
+    profiles:
+      - tools
+
+volumes:
+  vectorstore:

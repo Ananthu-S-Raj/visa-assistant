@@ -1,0 +1,55 @@
+{
+  "country": "Australia",
+  "visa_type": "Visitor Visa (Subclass 600)",
+  "document_type": "Application Guidelines",
+  "version": "2024",
+  "sections": [
+    {
+      "title": "Application Process Overview",
+      "content": [
+        "Check your eligibility using the Australian visa finder",
+        "Create an ImmiAccount at immi.homeaffairs.gov.au",
+        "Select the appropriate visa stream (Tourist, Business, or Sponsored Family)",
+        "Complete the online application form",
+        "Gather all required documents",
+        "Pay the visa application fee (AUD $190)",
+        "Submit your application",
+        "Provide biometrics if requested",
+        "Wait for the decision (typically 20-30 days)",
+        "Receive your visa grant notification"
+      ]
+    },
+    {
+      "title": "Document Checklist",
+      "content": [
+        "Valid passport (valid for entire stay)",
+        "Recent passport-sized photograph",
+        "Birth certificate",
+        "Bank statements (last 3 months)",
+        "Employment or business registration documents",
+        "Tax returns (last 2 years)",
+        "Travel insurance documentation",
+        "Flight booking (outbound and return)",
+        "Accommodation details",
+        "Invitation letter (if visiting host)",
+        "Proof of ties to home country",
+        "Previous travel history evidence",
+        "Health examination results (if required)",
+        "Police clearance certificate (if required)"
+      ]
+    },
+    {
+      "title": "Important Guidelines",
+      "content": [
+        "Apply at least 6-8 weeks before your intended travel date",
+        "Do not book non-refundable flights before visa approval",
+        "Ensure you have adequate health insurance",
+        "Be prepared to undergo a health examination if requested",
+        "Keep all documents organized and accessible",
+        "Be honest and consistent in your application",
+        "Do not overstay your visa (strict enforcement)",
+        "You cannot work on a visitor visa"
+      ]
+    }
+  ]
+}

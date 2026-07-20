@@ -1,0 +1,42 @@
+{
+  "country": "United Kingdom",
+  "visa_type": "Standard Visitor Visa",
+  "document_type": "Embassy Procedures",
+  "version": "2024",
+  "sections": [
+    {
+      "title": "Application Centre Procedures",
+      "content": [
+        "Book your biometrics appointment online after completing the application",
+        "Arrive at the visa application centre 15 minutes before your appointment",
+        "Bring your appointment confirmation, passport, and supporting documents",
+        "Provide biometric information (fingerprints and photograph)",
+        "Submit all supporting documents in the order listed on your checklist",
+        "Keep your receipt for document collection",
+        "Track your application online using the reference number provided"
+      ]
+    },
+    {
+      "title": "Interview Preparation",
+      "content": [
+        "Most visitor visa applications do not require an interview",
+        "If interviewed, be prepared to discuss your travel plans",
+        "Explain your ties to your home country clearly",
+        "Provide evidence of financial support for your trip",
+        "Be honest and consistent in all your answers",
+        "Bring copies of all documents submitted with your application"
+      ]
+    },
+    {
+      "title": "Post-Application Process",
+      "content": [
+        "Your passport will be retained during processing (if applying in person)",
+        "Standard processing takes approximately 3 weeks",
+        "Priority processing available in some locations (5 working days)",
+        "Super priority processing available in select locations (next working day)",
+        "Decision letter will be sent to your registered email",
+        "Passport with visa can be collected or sent via courier"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "country": "United States",
+  "visa_type": "B-2 Tourist Visa",
+  "document_type": "Application Guidelines",
+  "version": "2024",
+  "sections": [
+    {
+      "title": "Step-by-Step Application Process",
+      "content": [
+        "Gather all required documents before starting the application",
+        "Complete the DS-160 form online at ceac.state.gov",
+        "Upload a compliant photograph (2x2 inches, white background, recent)",
+        "Pay the $185 application fee through the designated payment portal",
+        "Schedule your interview at the nearest US Embassy or Consulate",
+        "Attend the interview with all required documents",
+        "Wait for the visa decision (typically 2-4 weeks)"
+      ]
+    },
+    {
+      "title": "Document Checklist",
+      "content": [
+        "Valid passport with 6+ months validity",
+        "DS-160 confirmation page",
+        "Visa application fee payment receipt",
+        "One recent 2x2 inch photograph",
+        "Bank statements (3-6 months)",
+        "Employment verification letter",
+        "Tax returns (2-3 years)",
+        "Travel itinerary",
+        "Hotel reservations",
+        "Round-trip flight booking",
+        "Proof of ties to home country"
+      ]
+    },
+    {
+      "title": "Important Reminders",
+      "content": [
+        "Do not book non-refundable flights before visa approval",
+        "Keep all documents organized in a clear folder",
+        "Arrive 15 minutes early for your interview",
+        "Do not bring electronic devices to the embassy",
+        "Be prepared to explain your travel plans clearly",
+        "Have financial documents readily accessible",
+        "Practice answering common interview questions"
+      ]
+    }
+  ]
+}
